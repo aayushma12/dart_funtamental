@@ -1,0 +1,17 @@
+void main() {
+  List<int> arr = [];
+
+  for (int i = 1; i <= 100; i++) {
+    arr.add(i);
+  }
+
+  int sum = 0;
+
+  for (int num in arr) {
+    if (num % 2 == 0) {
+      sum += num;
+    }
+  }
+
+  print('Sum of even numbers from 1 to 100 is: $sum');
+}
